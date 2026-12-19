@@ -1,6 +1,6 @@
 # Evidence inventory
 
-These are six distinct, user-supplied screenshot files inspected by the reviewing assistant on December 19, 2026. They are byte-preserved copies, not reconstructed UI or generated images. Capture times are filename labels, not authenticated timestamps or execution telemetry. Verify file integrity using the checksums; a matching hash does not authenticate the original capture or establish backend state.
+These are six distinct screenshots captured and supplied by Aqueelah Emanuel (AQ’S CORNER LLC) during her December 19, 2026 investigation. AI-assisted evidence review inspected the six files and checked their integrity. They are byte-preserved copies, not reconstructed UI or generated images. Capture times are filename labels, not authenticated timestamps or execution telemetry. Verify file integrity using the checksums; a matching hash does not authenticate the original capture or establish backend state.
 
 | ID | File | Filename time | Observation |
 |---|---|---|---|
@@ -15,4 +15,4 @@ Duplicate disposition: a second 2:08:35 AM screenshot was byte-identical to E01 
 
 E06 was available to this reviewer but not reattached in Gemini’s final consolidated turn. Its observation is independently attributed to E06, not to that final model response. Unrelated audit screenshots accidentally submitted to Gemini were excluded.
 
-No email address, card details or account ID were apparent in these six visible crops on inspection. The published crops are the supplied evidence files; no account identifier or payment details were apparent during review. No tooltip or post-reset capture is required for the scoped conclusion; neither was collected in this evidence set.
+No email address, card details or account ID were apparent in these six visible crops on inspection. The published crops preserve the supplied evidence files. No tooltip or post-reset capture is required for the scoped conclusion; neither was collected in this evidence set.
