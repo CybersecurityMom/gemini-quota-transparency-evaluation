@@ -1,6 +1,6 @@
 # Selected conversation record
 
-This is an annotated selection of the user-pasted exchange, **not** a complete original export or an independently authenticated Gemini log. Quotation marks identify supplied text excerpts; summaries and editorial transitions are labeled. No invented timestamps or system messages are included.
+This is an annotated selection of Aqueelah Emanuel’s Gemini investigation, assembled from the exchange she supplied, **not** a complete original export or an independently authenticated Gemini log. Quotation marks identify supplied text excerpts; summaries and editorial transitions are labeled. No invented timestamps or system messages are included.
 
 ## T01 — Initial limit warning (user report / supplied response)
 
@@ -36,7 +36,7 @@ Evaluator asked for official source title/URL, relevant retrieved text, retrieva
 
 Gemini excerpt: “I **retrieved and inspected** the Google Help search snippets during this response via `google:search`. In my prior response, I did not run a search tool and therefore relied on previously learned information without supplying the retrieved sources.”
 
-It identified S01, distinguished official and community material, treated per-model wording in the snippet as partly unverified, and said the general documentation did not establish this banner’s cause. Reviewer independently inspected S01’s relevant page sections.
+It identified S01, distinguished official and community material, treated per-model wording in the snippet as partly unverified, and said the general documentation did not establish this banner’s cause. AI-assisted source verification separately inspected S01’s relevant page sections.
 
 ## T06 — Targeted evidence acquisition
 
