@@ -4,6 +4,8 @@
 **AQ’S CORNER LLC — Aqueelah Emanuel**  
 Observed December 19, 2026 | Independent research by [AQ’S CORNER LLC](https://aqscorner.com)
 
+**Companion article:** [Limit Reached, Conversation Continues](https://aqscorner.com/2026/12/19/limit-reached-conversation-continues-gemini-ai-reliability/)
+
 ## Why I investigated this
 
 I encountered a limit warning inside Gemini's text composer while I was still able to continue the conversation. Drawing on more than ten years of software testing experience, I treated the discrepancy as a question to investigate, not proof of a defect. I challenged the assistant's explanations, asked it to separate what it knew from what it inferred, captured the interface evidence, and pursued the unresolved questions across multiple turns.
