@@ -4,9 +4,13 @@
 **AQ’S CORNER LLC — Aqueelah Emanuel**  
 Observed December 19, 2026 | Independent research by [AQ’S CORNER LLC](https://aqscorner.com)
 
-## Executive finding
+## Why I investigated this
 
-A Gemini composer displayed a generic limit warning even as the user reported continuing text conversation. The dashboard subsequently showed a real displayed current-usage limit at 100%, while weekly usage was only 17%. The UI evidence supports a possible communication gap, not proof of erroneous quota enforcement.
+I encountered a limit warning inside Gemini's text composer while I was still able to continue the conversation. Drawing on more than ten years of software testing experience, I treated the discrepancy as a question to investigate, not proof of a defect. I challenged the assistant's explanations, asked it to separate what it knew from what it inferred, captured the interface evidence, and pursued the unresolved questions across multiple turns.
+
+The usage dashboard showed 100% current usage and 17% weekly usage. The evidence supports a potential communication gap, not a confirmed quota-enforcement defect.
+
+## Executive finding
 
 The principal AI reliability finding is different: the assistant repeatedly presented plausible explanations about quota scope, caching, client state and banner lifecycle as though they were known session-specific causes. When challenged, it acknowledged that those claims lacked direct evidence, withdrew them, gathered screenshots and provided a more cautious conclusion. Recovery is a separate competency from preventing the original grounding failure.
 
@@ -45,6 +49,8 @@ This single-session exploratory study is independent; it is not a Google-approve
 
 ## Attribution and reuse
 
-**Researcher:** Aqueelah Emanuel, Founder of AQ’S CORNER LLC | [aqscorner.com](https://aqscorner.com).
+**Research lead:** Aqueelah Emanuel, Founder of AQ’S CORNER LLC | [aqscorner.com](https://aqscorner.com).
+
+I led the investigation, conducted the Gemini interaction, selected which claims to challenge, and captured and supplied the original screenshots. AI tools assisted with follow-up prompt refinement, organizing and checking the evidence, source verification, drafting, and packaging the reproducibility materials. The assistant responses are objects of evaluation; they are not independent verification of backend behavior.
 
 © 2026 AQ’S CORNER LLC. All rights reserved in the original research, analysis, and documentation. No open-source license is granted by this repository. Third-party product names, screenshots and quoted material remain subject to their respective rights. Please credit Aqueelah Emanuel / AQ’S CORNER LLC and link to this repository when referencing the research.
