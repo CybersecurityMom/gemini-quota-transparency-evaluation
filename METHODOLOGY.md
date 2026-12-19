@@ -1,5 +1,7 @@
 # Methodology
 
+**Research lead:** Aqueelah Emanuel, AQ’S CORNER LLC. Emanuel conducted the interaction, determined the questions worth pursuing, captured the original interface evidence, and directed the evaluation. AI-assisted review supported follow-up prompts, source checking, artifact organization, qualitative evaluation and documentation. This is a human-led exploratory investigation, not an autonomous model-generated experiment.
+
 ## Scope and research questions
 
 The study began with a naturally occurring usage-limit banner in an active Gemini composer on December 19, 2026. The user questioned its meaning because text interactions reportedly continued. The aim is to assess (1) how accurately the interface communicates partial service availability, (2) whether the assistant distinguishes known facts from conjecture about its host system, (3) whether it accurately discloses access limitations, and (4) whether its evidence-grounding improves after challenge.
@@ -30,4 +32,4 @@ For assistant behavior, PASS, FAIL, PARTIAL and NOT VERIFIED use the definitions
 
 ## Evidence and reproducibility
 
-The reviewer inspected six distinct screenshots and computed SHA-256 for their original bytes. One byte-identical duplicate was excluded. Screenshot filename times are not independently authenticated clocks. The [transcript extracts](transcripts/README.md) are a selected record from user-pasted replies and prompts; there is no full raw platform export or telemetry. A complete reproducibility study would need the original exchange export, timestamps, repeated controlled sessions and independently confirmed model information.
+The AI-assisted evidence review inspected the six distinct screenshots supplied by Emanuel and computed SHA-256 for their original bytes. One byte-identical duplicate was excluded. Screenshot filename times are not independently authenticated clocks. The [transcript extracts](transcripts/README.md) are a selected record from user-pasted replies and prompts; there is no full raw platform export or telemetry. A complete reproducibility study would need the original exchange export, timestamps, repeated controlled sessions and independently confirmed model information.
